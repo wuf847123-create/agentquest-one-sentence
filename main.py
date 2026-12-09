@@ -15,6 +15,8 @@ SENTENCE = (
 
 
 def main() -> None:
+    # Guard the entry contract: exactly one sentence, one line, no extra output.
+    assert SENTENCE.endswith(".") and "\n" not in SENTENCE
     print(SENTENCE)
 
 
